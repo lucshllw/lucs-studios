@@ -23,6 +23,8 @@ const PICK = {
   aizawa: [0, 1, 2, 3, 4, 5, 6],
   // Olucius (26/11): quadros 1080p das gravações reais do jogo (Lucius/video/rec) — título, floresta, quarto, boss, sobre, projetos, fim
   olucius: [0, 1, 2, 3, 4, 5, 6],
+  // Yuun (30/11): quadros 1920×1200 da gravação de yuun.online
+  yuun: [0, 2, 4, 5, 6],
 };
 sharp.concurrency(4);
 const manifest = {};
