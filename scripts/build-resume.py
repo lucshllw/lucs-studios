@@ -1,4 +1,4 @@
-# Gera public/docs/lucas-melo-resume.pdf (ReportLab). 15/11/2026: DanZ Editor, domínio lucasstudio.xyz. 30/11/2026: Yuun, Aizawa e Olucius; novas tecnologias.
+# Gera public/docs/lucas-melo-resume.pdf (ReportLab). 15/11/2026: DanZ Editor, domínio lucasstudio.xyz. 30/11/2026: Yuun, Aizawa e Olucius; novas tecnologias. 08/12/2026: Daniel Does Graphics.
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.colors import HexColor
@@ -15,6 +15,7 @@ TX = ParagraphStyle("t", fontName="Helvetica", fontSize=8.8, leading=11.6, textC
 PT = ParagraphStyle("pt", fontName="Helvetica-Bold", fontSize=9, leading=11.6, spaceBefore=3, textColor=WHITE)
 PROJ = [
  ("Yuun", "yuun.online", "Comissão: portfólio de um editor de MMV montado como uma linha do tempo de edição: hero em papel rasgado sobre céu de anime que se abre na rolagem, timecode que conduz os trabalhos em destaque, visualizações por plataforma, comissões e redes, em inglês, francês e português. React, TypeScript, Vite, Canvas 2D e GSAP."),
+ ("Daniel Does Graphics", "danieldoesgraphics.com", "Comissão: portfólio de um motion designer e animador em formato de revista em quadrinhos: edição que se imprime na abertura, painéis em retícula, linhas de velocidade e páginas de impacto conduzem a rolagem, séries de edições com players próprios, bastidores de rigging, redes e comissões. React, TypeScript, Vite, GSAP (ScrollTrigger) e Lenis."),
  ("Aizawa Studio", "aizawastudio.vercel.app", "Comissão: portfólio de um animador e editor de MMV com corredor 3D em tempo real: cada quadro é uma edição com ficha e player, saída para uma floresta no rodapé, formulário de comissões, arquivo de projetos e painel ADM para o cliente publicar. React, TypeScript, Vite, Three.js, GSAP, Lenis, Blender e Node.js."),
  ("DanZ Editor", "danzeditor.vercel.app", "Comissão: portfólio de um editor de vídeo em mundo 3D retrô VHS: fitas que tocam prévias numa TV de tubo, intro de abas em glitch, videoteca, pedidos de comissão e painel ADM para o cliente publicar sozinho. React, TypeScript, Vite, Three.js, GSAP, Lenis e Node.js."),
  ("Olucius", "oluciusedito.vercel.app", "Comissão: portfólio jogável em pixel art para um editor de MMV/AMV: casa, floresta isométrica com combate por turnos contra goblins, chefe na caverna, progresso salvo, controles de toque e grade de projetos com prévias. React, TypeScript, Vite, Canvas 2D, GSAP e Lenis."),

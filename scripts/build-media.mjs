@@ -25,6 +25,8 @@ const PICK = {
   olucius: [0, 1, 2, 3, 4, 5, 6],
   // Yuun (30/11): quadros 1920×1200 da gravação de yuun.online
   yuun: [0, 2, 4, 5, 6],
+  // Daniel Does Graphics (08/12): quadros 1920×1200 da gravação de danieldoesgraphics.com
+  daniel: [0, 1, 2, 3, 4, 5, 6],
 };
 sharp.concurrency(4);
 const manifest = {};
